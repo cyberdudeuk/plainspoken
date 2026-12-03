@@ -1,6 +1,6 @@
 // JavaScript linter (OpenSSF warnings criterion; secure development standing rule, 15 Nov 2026).
 // CI installs the pinned versions below and runs `npx eslint .`, which fails on any finding.
-// eslint@9.39.5, @eslint/js@9.39.5, globals@16.5.0
+// eslint@10.16.0, @eslint/js@10.0.1, globals@17.14.0
 import js from "@eslint/js";
 import globals from "globals";
 
