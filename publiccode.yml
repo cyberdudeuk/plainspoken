@@ -1,0 +1,32 @@
+# publiccode.yml: machine-readable description for public sector software catalogues.
+# Standard: https://yml.publiccode.tools  Drafted from the launchpad card and CITATION.cff, following the
+# dq-commons pattern. legal.license restates the repository's own licence files; it changes no licence.
+# No email address is given: contact is by the contact form only.
+publiccodeYmlVersion: '0'
+name: Plainspoken
+url: https://github.com/cyberdudeuk/plainspoken
+landingURL: https://cyberdudeuk.github.io/plainspoken/
+platforms:
+- web
+categories:
+- e-learning
+developmentStatus: development
+softwareType: standalone/web
+description:
+  en:
+    shortDescription: 'A phone-first speaking coach for anyone who speaks at work, with situations drawn from public sector
+      settings: a daily 20-minute routine, event...'
+    longDescription: 'A phone-first speaking coach for anyone who speaks at work, with situations drawn from public sector
+      settings: a daily 20-minute routine, event preparation, speak-and-score, role-play and a live cue card. It is for: Anyone
+      who wants to speak more clearly at work. Status, as the project states it: Personal project.'
+    documentation: https://cyberdudeuk.github.io/plainspoken/
+legal:
+  license: PolyForm-Noncommercial-1.0.0 AND CC-BY-NC-4.0
+maintenance:
+  type: community
+  contacts:
+  - name: Plainspoken maintainers (contact form only)
+localisation:
+  localisationReady: false
+  availableLanguages:
+  - en
