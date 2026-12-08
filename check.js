@@ -23,7 +23,7 @@ const ids = [...app.matchAll(/<symbol id="([^"]+)"/g)].map(m => m[1]);
 const used = [...new Set([...js.matchAll(/["'(](i-[a-z]+)["')]/g)].map(m => m[1]))];
 const missing = used.filter(u => !ids.includes(u));
 ok(missing.length === 0, "C9 every icon used has a symbol (" + (missing.join(",") || "none missing") + ")");
-ok(/© 2026 Emanuel Silva/.test(app), "C10 copyright notice present");
+ok(/© 2026 cyberdudeuk/.test(app), "C10 copyright notice present");
 ok((/prefers-reduced-motion: reduce\)"\)\.matches\) return/.test(app) || (/function confetti\(\)\{[\s\S]{0,200}if \(reduceMotion\(\)\) return;/.test(app) && /function reduceMotion\(\)\{ return state\.settings\.motion==="reduce" \|\| mq\("\(prefers-reduced-motion: reduce\)"\); \}/.test(app))), "C11 celebration animation respects reduced motion (device setting or the app's own setting)");
 ok(/:root\[data-theme="dark"\]/.test(app) && /prefers-color-scheme: dark/.test(app), "C12 both themes defined");
 const visible = app.replace(/<script[\s\S]*?<\/script>/g, "") + js.replace(/\/\*[\s\S]*?\*\//g, "");
@@ -40,7 +40,7 @@ const govBad = ["OFFICIAL-SENSITIVE","OFFICIAL SENSITIVE","SECRET","Crown copyri
 ok(/Independent project\./.test(footer) && /personal capacity, outside working hours/.test(app) && govBad.length === 0, "C19 independence statement present; no classification or affiliation wording (" + (govBad.join(", ") || "none") + ")");
 const lic = rd("LICENSE"), licc = rd("LICENSE-CONTENT"), readme = rd("README.md");
 const fsx = f => fs.existsSync(path.join(__dirname, f));
-ok(/PolyForm Noncommercial License 1\.0\.0/.test(lic) && /Required Notice: Copyright \(c\) 2026 Emanuel Silva/.test(lic) && /Attribution-NonCommercial 4\.0 International/.test(licc) && fsx("NOTICE") && fsx("TRADEMARKS.md") && /PolyForm Noncommercial/.test(app) && /CC BY-NC 4\.0/.test(app) && /PolyForm Noncommercial/.test(readme) && /CC BY-NC 4\.0/.test(readme) && !/MIT licen[cs]e\.?<\/p>|MIT \(code\)|Code under the MIT|Apache-2\.0 \(code\)|Code: Apache License|content CC BY 4\.0\)|CC BY 4\.0 \(text/.test(app + readme), "C20 licences consistent: PolyForm Noncommercial (code), CC BY-NC 4.0 (content), across LICENSE, LICENSE-CONTENT, NOTICE, app and README");
+ok(/PolyForm Noncommercial License 1\.0\.0/.test(lic) && /Required Notice: Copyright \(c\) 2026 cyberdudeuk/.test(lic) && /Attribution-NonCommercial 4\.0 International/.test(licc) && fsx("NOTICE") && fsx("TRADEMARKS.md") && /PolyForm Noncommercial/.test(app) && /CC BY-NC 4\.0/.test(app) && /PolyForm Noncommercial/.test(readme) && /CC BY-NC 4\.0/.test(readme) && !/MIT licen[cs]e\.?<\/p>|MIT \(code\)|Code under the MIT|Apache-2\.0 \(code\)|Code: Apache License|content CC BY 4\.0\)|CC BY 4\.0 \(text/.test(app + readme), "C20 licences consistent: PolyForm Noncommercial (code), CC BY-NC 4.0 (content), across LICENSE, LICENSE-CONTENT, NOTICE, app and README");
 const notice = fsx("NOTICE") ? rd("NOTICE") : "";
 ok(/ADDITIONAL PERMISSION/.test(notice) && /not-for-profit purpose/.test(notice) && /COMMERCIAL USE/.test(notice) && /written permission/.test(notice) && /not-for-profit/.test(readme) && /Commercial use is not permitted without written permission/.test(readme) && /commercial use needs written permission/.test(app), "C21 not-for-profit permission and commercial-use rule stated in NOTICE, README and app");
 const exists = f => fs.existsSync(path.join(__dirname, f));

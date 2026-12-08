@@ -1,5 +1,5 @@
 TEAM
-  Product owner and author: Emanuel Silva
+  Product owner and author: cyberdudeuk
   Built with: Claude (Anthropic)
 
 SITE

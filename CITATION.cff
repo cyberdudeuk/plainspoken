@@ -3,8 +3,7 @@ message: If you use Plainspoken, please cite it as below.
 type: software
 title: "Plainspoken: a phone-first speaking coach for work"
 authors:
-  - given-names: Emanuel
-    family-names: Silva
+  - name: cyberdudeuk
     orcid: "https://orcid.org/0009-0000-5880-7219"
 license: PolyForm-Noncommercial-1.0.0
 version: 2.6.0

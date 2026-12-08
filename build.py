@@ -22,8 +22,8 @@ desc = "Plainspoken: a daily speaking coach for public servants. Routine, event 
 head = f'''<!doctype html><html lang="en-GB"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="{desc}">
-<meta name="author" content="Emanuel Silva">
-<meta name="copyright" content="© 2026 Emanuel Silva. Code PolyForm Noncommercial 1.0.0; content CC BY-NC 4.0.">
+<meta name="author" content="cyberdudeuk">
+<meta name="copyright" content="© 2026 cyberdudeuk. Code PolyForm Noncommercial 1.0.0; content CC BY-NC 4.0.">
 <link rel="license" href="LICENSE">
 <meta name="application-name" content="Plainspoken">
 <meta name="generator" content="build.py; app v{version}; commit {commit}">
