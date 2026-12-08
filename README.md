@@ -8,7 +8,7 @@ A phone-first speaking coach for anyone who speaks at work, with situations draw
 - **Claude version (coaching, role-play, synced data):** https://claude.ai/artifact/22Zr4rKqNhjk2QwcUdbXV9
 - **Full written plan:** https://claude.ai/artifact/97sLuwHx6tT5Bwp4skDiWL
 
-© 2026 Emanuel Silva. Developed in a personal capacity, outside working hours. An independent project: not affiliated with, endorsed by or produced on behalf of any government, public body or other organisation it mentions.
+© 2026 cyberdudeuk. Developed in a personal capacity, outside working hours. An independent project: not affiliated with, endorsed by or produced on behalf of any government, public body or other organisation it mentions.
 
 ## Quick start
 
@@ -84,6 +84,6 @@ Free for personal use and for charities, not-for-profit organisations and not-fo
 | Adapting it for a not-for-profit purpose | Yes, keep the credit and the same licence terms |
 | Selling it, putting it in a paid product, or using it in for-profit training or consultancy | No, unless you get written permission (open an issue) |
 
-Attribute content as: "Plainspoken by Emanuel Silva, CC BY-NC 4.0". These are source-available licences, not OSI-approved open source licences.
+Attribute content as: "Plainspoken by cyberdudeuk, CC BY-NC 4.0". These are source-available licences, not OSI-approved open source licences.
 
 Thresholds (pace band, fillers per minute, gates) are planning choices, not research norms. Ideas and bugs: open an issue.

@@ -1,6 +1,6 @@
 # Maintenance runbook
 
-How Plainspoken is operated and kept healthy. Owner: Emanuel Silva (@cyberdudeuk).
+How Plainspoken is operated and kept healthy. Owner: cyberdudeuk (@cyberdudeuk).
 
 ## Routines
 
